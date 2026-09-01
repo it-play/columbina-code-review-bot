@@ -4,7 +4,7 @@
  * 리포지토리별로 바꿀 수 없게 상수로 둔다 — 부르는 이름이 리포마다 다르면
  * 사람이 어디서 뭐라고 불러야 하는지 알 수 없고, 설정을 읽기 전에는 걸러낼 수도 없다.
  */
-export const BOT_MENTION = "itplay-code-review-bot";
+export const BOT_MENTION = "columbina-code-review-bot";
 
 /**
  * 이 봇의 설정 네임스페이스 키. 앞에 있는 것부터 순서대로 적용한다(뒤가 이긴다).
